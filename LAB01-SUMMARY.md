@@ -8,10 +8,10 @@ How to fill this in
 - Commit this file as you go, with a message such as: docs(summary): add step 2
 -->
 
-- **Name:** TODO
-- **ID:** TODO
-- **Repository:** TODO  <!-- https://github.com/<your-username>/cce5051-lab01-<your-id> -->
-- **Git version:** TODO  <!-- output of: git --version -->
+- **Name:** S. Athreya Shankar
+- **ID:** 261100660012
+- **Repository:** https://github.com/sathreyashankar/cce5051-lab01-261100660012.git
+- **Git version:** 2.55.0
 
 ---
 
@@ -20,11 +20,17 @@ How to fill this in
 **`git log --oneline` after step 1:**
 
 ```text
-TODO
+6810b04 (HEAD -> main, origin/main, origin/HEAD) chore: ignore env files
+e619cd6 feat(events): add the open source sprint The Cloud club asked for the sprint to be listed
+589cb0c fix(events): correct the hackathon title
+33e66f6 Initial commit
 ```
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-TODO
+
+git diff compares the changes in my working directory with the staging area. It displays modifications that I have made but have not yet staged using git add.
+
+git diff --staged compares the staging area with my latest commit (HEAD). It displays the changes that I have staged and are ready to be committed.
 
 ## Step 2 · A commit hook the whole team shares
 
